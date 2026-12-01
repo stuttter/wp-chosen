@@ -29,7 +29,7 @@
 		"> 2%"
 	],
 	"devDependencies": {
-		"autoprefixer": "^10.6.2",
+		"autoprefixer": "^10.7.1",
 		"cssnano": "^9.9.0",
 		"postcss": "^8.5.34",
 		"postcss-advanced-variables": "^5.0.0",
