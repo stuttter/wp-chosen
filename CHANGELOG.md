@@ -4,6 +4,10 @@ The authoritative release history is maintained in `readme.txt`.
 
 ## Unreleased
 
+## 6.4.1 (2026-12-04)
+
+- Declare compatibility with WordPress 7.2.
+
 ## 6.4.0 (2026-10-04)
 
 - Update the bundled Chosen library to 4.0.0.
